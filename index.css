@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Ovo&display=swap');
+
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box; 
+    font-size: 20px;
+    font-family: Nunito Sans;
+}
+header{
+    background: url(./app-link-background.svg) no-repeat center/cover;
+    height: 100vh;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0, 0.2);
+    padding: 10px 20px;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    width: 100%;
+}
+nav .logo{
+    width: 20%;
+}
+nav img{
+    width: 100%;
+}
+.nav-links{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 1.5rem;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.header-content{
+    /* background-color: burlywood; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    gap: 1rem;
+    margin-top: 2rem;
+    height: 100vh;
+}
+.header-content h1{
+    font-size: 4.5rem;
+    text-align: center;
+    margin-top: 5rem;
+}
+.header-content a{
+    background-color: hotpink;
+    color: white;
+    padding: 10px 20px;
+    border-radius: .5rem;
+}
+img[alt="ios-store"]{
+    height: 2.8rem;
+    
+}
+.playstore{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.features{
+    /* background-color: burlywood; */
+    padding: 1rem;
+    height: 50vh;
+}
+.features h1{
+    font-size: 3rem;
+    text-align: center;
+    font-family: Nunito Sans;
+}
+.features .inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    gap: .5rem;
+    /* background-color: aqua; */
+    height: 40vh;
+    font-family: Nunito Sans;
+}
+.features img{
+    width: 6rem;
+    margin-bottom: .5rem;
+}
+.enjoy-cont{
+    box-sizing: border-box;background: url(./banner-1.webp)no-repeat center/cover;
+    height: 130vh;
+}
+
+.enjoy-cont h1{
+    /* background-color: burlywood; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-decoration: solid;
+    color: white;
+    gap: 5rem;
+    margin-top: 1rem;
+    height: 140vh;
+    font-size: 5rem;
+    font-family: Nunito;
+    font-style: bold;
+}
+.menu-cont{
+    background: url(./banner-2.webp)no-repeat center/cover;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.menu-cont h1{
+    /* background-color: burlywood; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: solid;
+    color: white;
+    gap: 5rem;
+    /* margin-top: 1rem; */
+    height: 65vh;
+    font-size: 5rem;
+    font-family: Nunito;
+    font-style: bold;
+    /* font-weight: normal; */
+}
+
+
+.menu-cont button{
+    background: rgba(0, 0, 0, 0.0);
+    color: white;
+    padding: 10px 30px;
+    border: 3px solid white;
+    border-radius: 3rem;
+    font-size: 1.5rem;
+}
+
+ .connect{
+    /* background-color: yellow; */
+    padding: 2rem;
+}
+.connect h3{
+    font-size: 1.5rem;
+}
+.connect h1{
+    font-size: 2.5rem;
+    text-align: center;
+    font-family:  Nunito;
+}
+.Quick a{
+    color: black;
+}
+.connect .grid{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    padding: 3rem;
+    line-height: 2rem;
+}
+.connect input{
+    padding: 10px;
+    border-radius: 2rem;
+    outline: none;
+    border: 2px solid black;
+    width: 100%;
+}
+#email-btn-image{
+    height: 2.5rem;
+    position: absolute;
+    right: 0px;
+    bottom: 0px;
+}
+.d-felx{
+    display: flex;
+    gap: 2rem;
+    padding: 10px;
+}
+.email-sec{
+    /* background-color: red; */
+    position: relative;
+    width: 80%;
+}
+footer{
+    background: linear-gradient(to right,rgba(0, 0, 255, 0.551), pink,hotpink);
+    padding: 1rem;
+    text-align: center;
+    color: white;
+
+}
+
+/* mobile screen responsive code */
+
+@media (max-width:576px)
+{
+    *{
+        font-size: 15px;
+    }
+    header{
+        height: 120vh;
+    }
+    nav{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center ;
+    }
+    nav .logo{
+        width: 50%;
+    }
+    .header-content h1{
+        font-size: 3rem;
+        text-align: center;
+    }
+    .header-content{
+        /* height: 70vh; */
+        gap: 2rem;
+    }
+    img[alt="ios-store"]{
+        height: 3.5rem;
+    }
+    .features .inner{
+        flex-direction: column;
+        margin-top: 2rem;
+    }
+
+    .features{
+    /* background-color: burlywood; */
+    padding: 2rem;
+    height: 100vh;
+    }
+    .enjoy-cont{
+        height: 60vh;
+    }
+    .enjoy-cont h1{
+        font-size: 3rem;
+        height: 60vh;
+    }
+    .connect .grid{
+        grid-template-columns: auto;
+        justify-content: center;
+        align-items: center;
+    }
+    #email-btn-image{
+        height: 3rem;
+        right: 0px;
+    }
+    .connect{
+        background-color: rgba(233, 220, 220, 0.644);
+        border-top: .5px solid grey;
+    }
+}
